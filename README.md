@@ -1,0 +1,1 @@
+If you so choose to alter this and publish it, give credit to WT and Tristan Wilkerson, to run click OS.bat and itll run n its own... i will push updates as needed, this does not include a auto updater, but i will make one in the near future
