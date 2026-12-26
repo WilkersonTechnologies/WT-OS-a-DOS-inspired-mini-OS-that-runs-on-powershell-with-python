@@ -1,0 +1,6 @@
+{
+  "system_name": "WT/OS",
+  "version": "1.0",
+  "startup_directory": ".",
+  "show_banner": true
+}
